@@ -38,11 +38,11 @@
 
 > Ganti bagian placeholder di bawah ini dengan link final milik project.
 
-| Kebutuhan | Link                                       |
-|---|--------------------------------------------|
+| Kebutuhan | Link                                                                |
+|---|---------------------------------------------------------------------|
 | Repository GitHub | [Daily Task Manager](https://github.com/Dapunta/Daily-Task-Manager) |
-| File APK | [Download APK](./app/build/outputs/apk/app-debug.apk) |
-| Demo YouTube | [Video Demo YouTube]()                     |
+| File APK | [Download APK](./app/build/outputs/apk/debug/app-debug.apk)         |
+| Demo YouTube | [Video Demo YouTube]()                                              |
 
 ---
 
